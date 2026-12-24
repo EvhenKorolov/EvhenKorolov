@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://open.spotify.com/user/21f6yy7o4zdnzdffahkzebd6i"><img src="https://ittusovkaeuserver.herokuapp.com/api/now_playing.svg" alt="Now playing on Spotify" width="48%"></a>
-  <a href="https://www.last.fm/user/fricker12"><img src="https://lastfm-recently-played.vercel.app/api?user=fricker12&count=7&width=360" alt="Recently played tracks from Last.fm" width="48%"></a>
+  <a href="https://www.last.fm/user/fricker12"><img src="https://ittusovkaeuserver.herokuapp.com/api/recent_tracks.svg" alt="Recently played tracks from Last.fm" width="48%"></a>
 </p>
 
 ## 📊 Dashboard
